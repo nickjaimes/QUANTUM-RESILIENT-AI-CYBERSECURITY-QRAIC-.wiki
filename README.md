@@ -1,10 +1,5 @@
 Quantum Resilient AI Cybersecurity (QRAIC)
 
-<div align="center">https://img.shields.io/badge/Quantum-Resilient%20AI%20Cybersecurity-blueviolet
-https://img.shields.io/badge/version-1.0.0-green
-https://img.shields.io/badge/license-Quantum--Resilient%20Security%20License-orange
-https://img.shields.io/badge/Rust-1.75%2B-orange
-https://img.shields.io/badge/Quantum-127%20qubits-blue
 
 The World's First Quantum-Resilient, AI-Driven Cybersecurity Platform
 
